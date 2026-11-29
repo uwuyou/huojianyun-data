@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-11-29T17:15:41+08:00",
-  "source": "DAIP NOTAM",
+  "fetched_at": "2026-11-30T02:08:00+08:00",
+  "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live",
   "next_launch": {
     "code": "Long March 6C · 4 satellites",
     "site": "太原卫星发射中心",
@@ -336,7 +336,7 @@
       "twilight": false,
       "twilightDesc": "深夜（太阳高度角 -22.7°）· 无法拍摄火箭云",
       "status": "go",
-      "source": "Launch Library 2"
+      "source": "Launch Library 2 + RocketLaunch.Live"
     },
     {
       "code": "Long March 12 · SatNet LEO Group TBD?",
@@ -408,7 +408,7 @@
           ]
         ]
       ],
-      "source": "DAIP NOTAM + Launch Library 2"
+      "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live"
     },
     {
       "code": "Hyperbola-3 · Demo Flight",
