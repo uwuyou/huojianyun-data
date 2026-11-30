@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T02:08:00+08:00",
+  "fetched_at": "2026-11-30T08:38:48+08:00",
   "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live",
   "next_launch": {
     "code": "Long March 6C · 4 satellites",
@@ -51,82 +51,6 @@
     "source": "Launch Library 2"
   },
   "upcoming": [
-    {
-      "code": "A6096/26",
-      "site": "酒泉卫星发射中心",
-      "site_lat": 40.967,
-      "site_lng": 100.267,
-      "mission_type": "载人航天/商业发射",
-      "window_start": "2026-11-30T05:06:00+08:00",
-      "window_end": "2026-11-30T05:36:00+08:00",
-      "est_t0": "2026-11-30T04:48:00+08:00",
-      "debris_zone": "落区 (41.42°N, 100.58°E)",
-      "debris_lat": 41.4242,
-      "debris_lng": 100.5815,
-      "direction": "东北",
-      "twilight_favorable": false,
-      "note": "深夜发射，高空进入地影，无法拍摄",
-      "spots": [
-        {
-          "name": "45号观礼点",
-          "type": "官方",
-          "detail": "约2km · 正对发射工位",
-          "lat": 40.955,
-          "lng": 100.285
-        },
-        {
-          "name": "96号观礼点",
-          "type": "官方",
-          "detail": "约2km · 地势略高",
-          "lat": 40.95,
-          "lng": 100.29
-        },
-        {
-          "name": "巴彦宝格德狼心山",
-          "type": "外围",
-          "detail": "远眺发射场全景",
-          "lat": 40.92,
-          "lng": 100.24
-        }
-      ],
-      "path": [
-        [
-          40.967,
-          100.267
-        ],
-        [
-          41.4242,
-          100.5815
-        ]
-      ],
-      "label": "2026年11月30日 05:06 · A6096/26",
-      "launchTime": "2026-11-29T21:06:00.000Z",
-      "sunAlt": -33.74,
-      "twilight": false,
-      "twilightDesc": "深夜（太阳高度角 -33.7°）· 无法拍摄火箭云",
-      "status": "go",
-      "debris_polygons": [
-        [
-          [
-            41.35306,
-            99.66306
-          ],
-          [
-            41.84389,
-            99.66306
-          ],
-          [
-            41.83306,
-            101.5
-          ],
-          [
-            40.66694,
-            101.5
-          ]
-        ]
-      ],
-      "source": "DAIP NOTAM"
-    },
     {
       "code": "A6142/26 + A6238/26",
       "site": "文昌航天发射场",
