@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-03T21:43:47+08:00",
-  "source": "DAIP NOTAM + RocketLaunch.Live",
+  "fetched_at": "2026-12-04T16:29:09+08:00",
+  "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live",
   "next_launch": {
-    "code": "A6344/26",
+    "code": "Long March 12 · SatNet LEO Group TBD?",
     "site": "文昌航天发射场",
     "site_lat": 19.6143,
     "site_lng": 110.9512,
     "mission_type": "海上发射 · 低倾角轨道",
-    "window_start": "2026-12-04T10:20:00+08:00",
-    "window_end": "2026-12-04T13:30:00+08:00",
-    "est_t0": "2026-12-04T10:02:00+08:00",
+    "window_start": "2026-12-07T10:20:00+08:00",
+    "window_end": "2026-12-13T15:00:00+08:00",
+    "est_t0": "2026-12-07T10:02:00+08:00",
     "debris_zone": "南海 · 落区 (21.68°N, 113.05°E)",
     "debris_lat": 21.6793,
     "debris_lng": 113.0472,
@@ -49,11 +49,11 @@
         113.0472
       ]
     ],
-    "label": "2026年12月04日 10:20 · A6344/26",
-    "launchTime": "2026-12-04T02:20:00.000Z",
-    "sunAlt": 47.52,
+    "label": "2026年12月10日 15:00 · Long March 12",
+    "launchTime": "2026-12-07T02:20:00.000Z",
+    "sunAlt": 47.43,
     "twilight": false,
-    "twilightDesc": "白天（太阳高度角 47.5°）· 无法拍摄火箭云",
+    "twilightDesc": "白天（太阳高度角 47.4°）· 无法拍摄火箭云",
     "status": "go",
     "debris_polygons": [
       [
@@ -71,80 +71,99 @@
         ]
       ]
     ],
-    "source": "DAIP NOTAM"
+    "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live"
   },
   "upcoming": [
     {
-      "code": "Long March 12 · SatNet LEO Group TBD?",
-      "site": "文昌航天发射场",
-      "site_lat": 19.6143,
-      "site_lng": 110.9512,
-      "mission_type": "海上发射 · 低倾角轨道",
-      "window_start": "2026-12-07T10:20:00+08:00",
-      "window_end": "2026-12-13T15:00:00+08:00",
-      "est_t0": "2026-12-07T10:02:00+08:00",
-      "debris_zone": "南海 · 落区 (21.68°N, 113.05°E)",
-      "debris_lat": 21.6793,
-      "debris_lng": 113.0472,
-      "direction": "东北 · 出海方向",
-      "twilight_favorable": false,
-      "note": "白天发射，高空尾迹不被阳光照亮，通常无法形成可见火箭云",
+      "code": "A6358/26 + A6359/26",
+      "site": "酒泉卫星发射中心",
+      "site_lat": 38.849,
+      "site_lng": 111.608,
+      "mission_type": "太阳同步轨道卫星",
+      "window_start": "2026-12-10T07:19:00+08:00",
+      "window_end": "2026-12-10T07:45:00+08:00",
+      "est_t0": "2026-12-10T07:01:00+08:00",
+      "debris_zone": "落区 (39.18°N, 107.33°E)",
+      "debris_lat": 39.1833,
+      "debris_lng": 107.3333,
+      "direction": "西",
+      "twilight_favorable": true,
+      "note": "接近晨昏时段，高空尾迹可能被阳光照亮，适合尾迹云/火箭云拍摄",
       "spots": [
         {
-          "name": "淇水湾沙滩",
-          "type": "免费",
-          "detail": "距发射塔约3km · 视野开阔",
-          "lat": 19.633,
-          "lng": 110.967
+          "name": "岢岚县团城村",
+          "type": "体验点",
+          "detail": "毗邻发射中心 · 尾迹远眺",
+          "lat": 38.79,
+          "lng": 111.65
         },
         {
-          "name": "富荣公寓楼顶",
-          "type": "白名单",
-          "detail": "约3.5km · 正对发射塔架",
-          "lat": 19.6345,
-          "lng": 110.9685
-        },
-        {
-          "name": "铜鼓岭",
-          "type": "远距",
-          "detail": "约8km · 尾迹云+海景组合",
-          "lat": 19.668,
-          "lng": 110.983
+          "name": "岢岚周边高点",
+          "type": "野外",
+          "detail": "尾迹云+山脊组合",
+          "lat": 38.81,
+          "lng": 111.58
         }
       ],
       "path": [
         [
-          19.6143,
-          110.9512
+          38.849,
+          111.608
         ],
         [
-          21.6793,
-          113.0472
+          38.5958,
+          109.4583
+        ],
+        [
+          39.1833,
+          107.3333
         ]
       ],
-      "label": "2026年12月10日 15:00 · Long March 12",
-      "launchTime": "2026-12-07T02:20:00.000Z",
-      "sunAlt": 47.43,
-      "twilight": false,
-      "twilightDesc": "白天（太阳高度角 47.4°）· 无法拍摄火箭云",
+      "label": "2026年12月10日 07:19 · A6358/26 + A6359/26",
+      "launchTime": "2026-12-09T23:19:00.000Z",
+      "sunAlt": -2.32,
+      "twilight": true,
+      "twilightDesc": "晨昏阶段（太阳高度角 -2.3°）· 可拍摄火箭云",
       "status": "go",
       "debris_polygons": [
         [
           [
-            22.03778,
-            113.0
+            39.33333,
+            107.16667
           ],
           [
-            21.5,
-            113.0
+            39.21667,
+            107.58333
           ],
           [
-            21.5,
-            113.14167
+            39.03333,
+            107.5
+          ],
+          [
+            39.15,
+            107.08333
+          ]
+        ],
+        [
+          [
+            38.83333,
+            109.2
+          ],
+          [
+            38.63333,
+            109.85
+          ],
+          [
+            38.36667,
+            109.71667
+          ],
+          [
+            38.55,
+            109.06667
           ]
         ]
       ],
-      "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live"
+      "source": "DAIP NOTAM"
     },
     {
       "code": "Hyperbola-3 · Demo Flight",
