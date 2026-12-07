@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-07T11:11:44+08:00",
+  "fetched_at": "2026-12-07T22:03:15+08:00",
   "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live",
   "next_launch": {
-    "code": "Long March 12 · SatNet LEO Group TBD?",
+    "code": "Long March 12 · SatNet LEO Group TBD",
     "site": "文昌航天发射场",
     "site_lat": 19.6143,
     "site_lng": 110.9512,
@@ -49,7 +49,7 @@
         113.0472
       ]
     ],
-    "label": "2026年12月10日 15:00 · Long March 12",
+    "label": "2026年12月10日 15:00 · Long March 12 · SatNet LEO Group TBD",
     "launchTime": "2026-12-07T02:20:00.000Z",
     "sunAlt": 47.43,
     "twilight": false,
@@ -71,7 +71,7 @@
         ]
       ]
     ],
-    "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live"
+    "source": "DAIP NOTAM + RocketLaunch.Live"
   },
   "upcoming": [
     {
@@ -164,6 +164,199 @@
         ]
       ],
       "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live"
+    },
+    {
+      "code": "Long March 4B · Unknown Payload",
+      "site": "太原卫星发射中心",
+      "site_lat": 38.849,
+      "site_lng": 111.608,
+      "mission_type": "太阳同步轨道卫星",
+      "window_start": "2026-12-11T11:03:00+08:00",
+      "window_end": "2026-12-11T11:36:00+08:00",
+      "est_t0": "2026-12-11T10:45:00+08:00",
+      "debris_zone": "落区 (29.98°N, 110.78°E)",
+      "debris_lat": 29.975,
+      "debris_lng": 110.7833,
+      "direction": "南",
+      "twilight_favorable": false,
+      "note": "白天发射，高空尾迹不被阳光照亮，通常无法形成可见火箭云",
+      "spots": [
+        {
+          "name": "岢岚县团城村",
+          "type": "体验点",
+          "detail": "毗邻发射中心 · 尾迹远眺",
+          "lat": 38.79,
+          "lng": 111.65
+        },
+        {
+          "name": "岢岚周边高点",
+          "type": "野外",
+          "detail": "尾迹云+山脊组合",
+          "lat": 38.81,
+          "lng": 111.58
+        }
+      ],
+      "path": [
+        [
+          38.849,
+          111.608
+        ],
+        [
+          33.3167,
+          110.7708
+        ],
+        [
+          33.3167,
+          110.7708
+        ],
+        [
+          29.975,
+          110.7833
+        ]
+      ],
+      "label": "2026年12月11日 11:10 · Long March 4B",
+      "launchTime": "2026-12-11T03:03:00.000Z",
+      "sunAlt": 26.22,
+      "twilight": false,
+      "twilightDesc": "白天（太阳高度角 26.2°）· 无法拍摄火箭云",
+      "status": "go",
+      "debris_polygons": [
+        [
+          [
+            33.5,
+            110.68333
+          ],
+          [
+            33.48333,
+            110.9
+          ],
+          [
+            33.13333,
+            110.86667
+          ],
+          [
+            33.15,
+            110.63333
+          ]
+        ],
+        [
+          [
+            33.5,
+            110.68333
+          ],
+          [
+            33.48333,
+            110.9
+          ],
+          [
+            33.13333,
+            110.86667
+          ],
+          [
+            33.15,
+            110.63333
+          ]
+        ],
+        [
+          [
+            30.31667,
+            110.61667
+          ],
+          [
+            30.28333,
+            111.0
+          ],
+          [
+            29.63333,
+            110.95
+          ],
+          [
+            29.66667,
+            110.56667
+          ]
+        ]
+      ],
+      "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live"
+    },
+    {
+      "code": "Long March 12 · SatNet LEO Group TBD?",
+      "site": "文昌航天发射场",
+      "site_lat": 19.6143,
+      "site_lng": 110.9512,
+      "mission_type": "海上发射 · 低倾角轨道",
+      "window_start": "2026-12-14T15:18:00+08:00",
+      "window_end": "2026-12-14T15:48:00+08:00",
+      "est_t0": "2026-12-14T15:00:00+08:00",
+      "debris_zone": "南海 · 落区 (9.14°N, 119.21°E)",
+      "debris_lat": 9.14,
+      "debris_lng": 119.21,
+      "direction": "东南 · 出海方向",
+      "twilight_favorable": false,
+      "note": "白天发射，高空尾迹不被阳光照亮，通常无法形成可见火箭云",
+      "spots": [
+        {
+          "name": "淇水湾沙滩",
+          "type": "免费",
+          "detail": "距发射塔约3km · 视野开阔",
+          "lat": 19.633,
+          "lng": 110.967
+        },
+        {
+          "name": "富荣公寓楼顶",
+          "type": "白名单",
+          "detail": "约3.5km · 正对发射塔架",
+          "lat": 19.6345,
+          "lng": 110.9685
+        },
+        {
+          "name": "铜鼓岭",
+          "type": "远距",
+          "detail": "约8km · 尾迹云+海景组合",
+          "lat": 19.668,
+          "lng": 110.983
+        }
+      ],
+      "path": [
+        [
+          19.6143,
+          110.9512
+        ],
+        [
+          9.14,
+          119.21
+        ]
+      ],
+      "label": "2026年12月14日 15:25 · Long March 12",
+      "launchTime": "2026-12-14T07:18:00.000Z",
+      "sunAlt": 28.32,
+      "twilight": false,
+      "twilightDesc": "白天（太阳高度角 28.3°）· 无法拍摄火箭云",
+      "status": "go",
+      "debris_polygons": [
+        [
+          [
+            9.26667,
+            118.95
+          ],
+          [
+            9.46667,
+            119.21667
+          ],
+          [
+            8.95,
+            119.6
+          ],
+          [
+            8.75,
+            119.33333
+          ],
+          [
+            9.26667,
+            118.95
+          ]
+        ]
+      ],
+      "source": "DAIP NOTAM + Launch Library 2"
     },
     {
       "code": "Hyperbola-3 · Demo Flight",
