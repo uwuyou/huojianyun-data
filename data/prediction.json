@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-07T22:03:15+08:00",
+  "fetched_at": "2026-12-08T11:43:37+08:00",
   "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live",
   "next_launch": {
-    "code": "Long March 12 · SatNet LEO Group TBD",
+    "code": "A6237/26",
     "site": "文昌航天发射场",
     "site_lat": 19.6143,
     "site_lng": 110.9512,
@@ -49,7 +49,7 @@
         113.0472
       ]
     ],
-    "label": "2026年12月10日 15:00 · Long March 12 · SatNet LEO Group TBD",
+    "label": "2026年12月07日 10:20 · A6237/26",
     "launchTime": "2026-12-07T02:20:00.000Z",
     "sunAlt": 47.43,
     "twilight": false,
@@ -71,7 +71,7 @@
         ]
       ]
     ],
-    "source": "DAIP NOTAM + RocketLaunch.Live"
+    "source": "DAIP NOTAM"
   },
   "upcoming": [
     {
@@ -356,7 +356,7 @@
           ]
         ]
       ],
-      "source": "DAIP NOTAM + Launch Library 2"
+      "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live"
     },
     {
       "code": "Hyperbola-3 · Demo Flight",
