@@ -1,26 +1,6 @@
 {
-  "fetched_at": "2026-12-09T21:27:30+08:00",
+  "fetched_at": "2026-12-10T12:29:03+08:00",
   "records": [
-    {
-      "code": "Long March 2D · 4 x SatNet test satellites",
-      "site": "酒泉卫星发射中心",
-      "color": "#D68910",
-      "path": [
-        [
-          40.967,
-          100.267
-        ],
-        [
-          40.967,
-          100.267
-        ]
-      ],
-      "label": "04-01 12:00 · 白天发射 · Long March 2D · 4 x SatNet test satellites",
-      "launchTime": "2025-04-01T04:00:00Z",
-      "sunAlt": 48.98,
-      "twilight": false,
-      "twilightDesc": "白天（太阳高度角 49.0°）· 无法拍摄火箭云"
-    },
     {
       "code": "Long March 6 · Tianping-3A-02",
       "site": "太原卫星发射中心",
@@ -3000,6 +2980,26 @@
       "sunAlt": -22.89,
       "twilight": false,
       "twilightDesc": "深夜（太阳高度角 -22.9°）· 无法拍摄火箭云"
+    },
+    {
+      "code": "Long March 4B · Yaogan 56-22 to 27",
+      "site": "酒泉卫星发射中心",
+      "color": "#D68910",
+      "path": [
+        [
+          40.967,
+          100.267
+        ],
+        [
+          40.967,
+          100.267
+        ]
+      ],
+      "label": "12-10 07:27 · 傍晚发射 · Long March 4B · Yaogan 56-22 to 27",
+      "launchTime": "2026-12-09T23:27:00Z",
+      "sunAlt": -12.0,
+      "twilight": true,
+      "twilightDesc": "晨昏阶段（太阳高度角 -12.0°）· 可拍摄火箭云"
     }
   ]
 }
