@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T02:18:24+08:00",
+  "fetched_at": "2026-12-19T06:20:01+08:00",
   "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live",
   "next_launch": {
     "code": "Long March 6A · Yaogan 50-05",
@@ -48,7 +48,7 @@
     "twilight": false,
     "twilightDesc": "深夜（太阳高度角 -72.2°）· 无法拍摄火箭云",
     "status": "go",
-    "source": "Launch Library 2 + RocketLaunch.Live"
+    "source": "Launch Library 2"
   },
   "upcoming": [
     {
@@ -163,7 +163,7 @@
           ]
         ]
       ],
-      "source": "DAIP NOTAM + Launch Library 2"
+      "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live"
     },
     {
       "code": "Kuaizhou 11 · Unknown Payload",
@@ -239,7 +239,7 @@
           ]
         ]
       ],
-      "source": "DAIP NOTAM + Launch Library 2"
+      "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live"
     },
     {
       "code": "A6577/26",
