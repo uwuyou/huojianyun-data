@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-18T21:13:48+08:00",
-  "source": "RocketLaunch.Live",
+  "fetched_at": "2026-12-19T02:18:24+08:00",
+  "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live",
   "next_launch": {
-    "code": "Long March 6A · Unknown Payload",
+    "code": "Long March 6A · Yaogan 50-05",
     "site": "太原卫星发射中心",
     "site_lat": 38.849,
     "site_lng": 111.608,
-    "mission_type": "Unknown",
+    "mission_type": "Government/Top Secret",
     "window_start": "2026-12-19T01:04:00+08:00",
     "window_end": "2026-12-19T01:25:00+08:00",
-    "est_t0": "2026-12-19T00:52:00+08:00",
+    "est_t0": "2026-12-19T00:54:00+08:00",
     "debris_zone": "落区详情待官方公布",
     "debris_lat": 38.849,
     "debris_lng": 111.608,
@@ -42,11 +42,11 @@
         111.608
       ]
     ],
-    "label": "2026年12月19日 01:10 · Long March 6A",
-    "launchTime": "2026-12-18T17:10:00.000Z",
-    "sunAlt": -72.4,
+    "label": "2026年12月19日 01:12 · Long March 6A",
+    "launchTime": "2026-12-18T17:12:00.000Z",
+    "sunAlt": -72.19,
     "twilight": false,
-    "twilightDesc": "深夜（太阳高度角 -72.4°）· 无法拍摄火箭云",
+    "twilightDesc": "深夜（太阳高度角 -72.2°）· 无法拍摄火箭云",
     "status": "go",
     "source": "Launch Library 2 + RocketLaunch.Live"
   },
@@ -56,14 +56,14 @@
       "site": "文昌航天发射场",
       "site_lat": 19.6143,
       "site_lng": 110.9512,
-      "mission_type": "Communications",
+      "mission_type": "海上发射 · 低倾角轨道",
       "window_start": "2026-12-21T08:35:00+08:00",
-      "window_end": "2026-12-21T09:00:00+08:00",
-      "est_t0": "2026-12-21T08:22:00+08:00",
-      "debris_zone": "落区详情待官方公布",
-      "debris_lat": 19.6143,
-      "debris_lng": 110.9512,
-      "direction": "待定",
+      "window_end": "2026-12-21T09:11:00+08:00",
+      "est_t0": "2026-12-21T08:17:00+08:00",
+      "debris_zone": "南海 · 落区 (7.64°N, 120.60°E)",
+      "debris_lat": 7.6357,
+      "debris_lng": 120.5976,
+      "direction": "东南 · 出海方向",
       "twilight_favorable": false,
       "note": "白天发射，高空尾迹不被阳光照亮，通常无法形成可见火箭云",
       "spots": [
@@ -95,31 +95,89 @@
           110.9512
         ],
         [
-          19.6143,
-          110.9512
+          12.75,
+          116.5867
+        ],
+        [
+          7.6357,
+          120.5976
         ]
       ],
       "label": "2026年12月21日 08:40 · Long March 8A",
-      "launchTime": "2026-12-21T00:40:00.000Z",
-      "sunAlt": 18.51,
+      "launchTime": "2026-12-21T00:35:00.000Z",
+      "sunAlt": 21.01,
       "twilight": false,
-      "twilightDesc": "白天（太阳高度角 18.5°）· 无法拍摄火箭云",
+      "twilightDesc": "白天（太阳高度角 21.0°）· 无法拍摄火箭云",
       "status": "go",
-      "source": "Launch Library 2"
+      "debris_polygons": [
+        [
+          [
+            12.96667,
+            116.13333
+          ],
+          [
+            13.3,
+            116.58333
+          ],
+          [
+            12.43333,
+            117.26667
+          ],
+          [
+            12.08333,
+            116.81667
+          ],
+          [
+            12.96667,
+            116.13333
+          ]
+        ],
+        [
+          [
+            7.96667,
+            119.95
+          ],
+          [
+            8.4,
+            120.53333
+          ],
+          [
+            7.53333,
+            121.21667
+          ],
+          [
+            7.41667,
+            121.18333
+          ],
+          [
+            7.08333,
+            120.73333
+          ],
+          [
+            7.08333,
+            120.61667
+          ],
+          [
+            7.96667,
+            119.95
+          ]
+        ]
+      ],
+      "source": "DAIP NOTAM + Launch Library 2"
     },
     {
       "code": "Kuaizhou 11 · Unknown Payload",
       "site": "酒泉卫星发射中心",
       "site_lat": 40.967,
       "site_lng": 100.267,
-      "mission_type": "Unknown",
+      "mission_type": "载人航天/商业发射",
       "window_start": "2026-12-22T02:28:00+08:00",
       "window_end": "2026-12-22T02:50:00+08:00",
-      "est_t0": "2026-12-22T02:17:00+08:00",
-      "debris_zone": "落区详情待官方公布",
-      "debris_lat": 40.967,
-      "debris_lng": 100.267,
-      "direction": "待定",
+      "est_t0": "2026-12-22T02:10:00+08:00",
+      "debris_zone": "落区 (39.72°N, 101.78°E)",
+      "debris_lat": 39.7208,
+      "debris_lng": 101.775,
+      "direction": "东南",
       "twilight_favorable": false,
       "note": "深夜发射，高空进入地影，无法拍摄",
       "spots": [
@@ -151,17 +209,113 @@
           100.267
         ],
         [
-          40.967,
-          100.267
+          39.7208,
+          101.775
         ]
       ],
       "label": "2026年12月22日 02:35 · Kuaizhou 11",
-      "launchTime": "2026-12-21T18:35:00.000Z",
-      "sunAlt": -66.08,
+      "launchTime": "2026-12-21T18:28:00.000Z",
+      "sunAlt": -65.5,
       "twilight": false,
-      "twilightDesc": "深夜（太阳高度角 -66.1°）· 无法拍摄火箭云",
+      "twilightDesc": "深夜（太阳高度角 -65.5°）· 无法拍摄火箭云",
       "status": "go",
-      "source": "Launch Library 2"
+      "debris_polygons": [
+        [
+          [
+            39.78333,
+            101.48333
+          ],
+          [
+            39.95,
+            101.75
+          ],
+          [
+            39.66667,
+            102.06667
+          ],
+          [
+            39.48333,
+            101.8
+          ]
+        ]
+      ],
+      "source": "DAIP NOTAM + Launch Library 2"
+    },
+    {
+      "code": "A6577/26",
+      "site": "文昌航天发射场",
+      "site_lat": 19.6143,
+      "site_lng": 110.9512,
+      "mission_type": "海上发射 · 低倾角轨道",
+      "window_start": "2026-12-24T22:21:00+08:00",
+      "window_end": "2026-12-24T22:46:00+08:00",
+      "est_t0": "2026-12-24T22:03:00+08:00",
+      "debris_zone": "南海 · 落区 (18.38°N, 111.58°E)",
+      "debris_lat": 18.3792,
+      "debris_lng": 111.575,
+      "direction": "东南 · 出海方向",
+      "twilight_favorable": false,
+      "note": "深夜发射，高空进入地影，无法拍摄",
+      "spots": [
+        {
+          "name": "淇水湾沙滩",
+          "type": "免费",
+          "detail": "距发射塔约3km · 视野开阔",
+          "lat": 19.633,
+          "lng": 110.967
+        },
+        {
+          "name": "富荣公寓楼顶",
+          "type": "白名单",
+          "detail": "约3.5km · 正对发射塔架",
+          "lat": 19.6345,
+          "lng": 110.9685
+        },
+        {
+          "name": "铜鼓岭",
+          "type": "远距",
+          "detail": "约8km · 尾迹云+海景组合",
+          "lat": 19.668,
+          "lng": 110.983
+        }
+      ],
+      "path": [
+        [
+          19.6143,
+          110.9512
+        ],
+        [
+          18.3792,
+          111.575
+        ]
+      ],
+      "label": "2026年12月24日 22:21 · A6577/26",
+      "launchTime": "2026-12-24T14:21:00.000Z",
+      "sunAlt": -61.32,
+      "twilight": false,
+      "twilightDesc": "深夜（太阳高度角 -61.3°）· 无法拍摄火箭云",
+      "status": "go",
+      "debris_polygons": [
+        [
+          [
+            18.45,
+            111.03333
+          ],
+          [
+            18.88333,
+            111.65
+          ],
+          [
+            18.31667,
+            112.13333
+          ],
+          [
+            17.86667,
+            111.48333
+          ]
+        ]
+      ],
+      "source": "DAIP NOTAM"
     },
     {
       "code": "Long March 2C · Unknown Payload",
@@ -280,14 +434,14 @@
       "site": "文昌航天发射场",
       "site_lat": 19.6143,
       "site_lng": 110.9512,
-      "mission_type": "Communications",
+      "mission_type": "海上发射 · 低倾角轨道",
       "window_start": "2026-12-29T04:00:00+08:00",
-      "window_end": "2026-12-29T07:00:00+08:00",
+      "window_end": "2026-12-31T07:00:00+08:00",
       "est_t0": "2026-12-29T03:42:00+08:00",
-      "debris_zone": "落区详情待官方公布",
-      "debris_lat": 19.6143,
-      "debris_lng": 110.9512,
-      "direction": "待定",
+      "debris_zone": "南海 · 落区 (9.14°N, 119.21°E)",
+      "debris_lat": 9.14,
+      "debris_lng": 119.21,
+      "direction": "东南 · 出海方向",
       "twilight_favorable": false,
       "note": "深夜发射，高空进入地影，无法拍摄",
       "spots": [
@@ -319,17 +473,41 @@
           110.9512
         ],
         [
-          19.6143,
-          110.9512
+          9.14,
+          119.21
         ]
       ],
       "label": "2026年12月29日 04:00 · Long March 12",
       "launchTime": "2026-12-28T20:00:00.000Z",
-      "sunAlt": -43.09,
+      "sunAlt": -22.79,
       "twilight": false,
-      "twilightDesc": "深夜（太阳高度角 -43.1°）· 无法拍摄火箭云",
+      "twilightDesc": "深夜（太阳高度角 -22.8°）· 无法拍摄火箭云",
       "status": "go",
-      "source": "Launch Library 2"
+      "debris_polygons": [
+        [
+          [
+            9.26667,
+            118.95
+          ],
+          [
+            9.46667,
+            119.21667
+          ],
+          [
+            8.95,
+            119.6
+          ],
+          [
+            8.75,
+            119.33333
+          ],
+          [
+            9.26667,
+            118.95
+          ]
+        ]
+      ],
+      "source": "DAIP NOTAM + Launch Library 2"
     },
     {
       "code": "Long March 12A · Flight 2",
