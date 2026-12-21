@@ -1,26 +1,6 @@
 {
-  "fetched_at": "2026-12-21T23:59:42+08:00",
+  "fetched_at": "2026-12-22T06:57:30+08:00",
   "records": [
-    {
-      "code": "Long March 3B/E · Tianlian 2-05",
-      "site": "西昌卫星发射中心",
-      "color": "#1F618D",
-      "path": [
-        [
-          28.2463,
-          102.027
-        ],
-        [
-          28.2463,
-          102.027
-        ]
-      ],
-      "label": "04-27 23:54 · 白天发射 · Long March 3B/E · Tianlian 2-05",
-      "launchTime": "2025-04-27T15:54:00Z",
-      "sunAlt": -44.01,
-      "twilight": false,
-      "twilightDesc": "深夜（太阳高度角 -44.0°）· 无法拍摄火箭云"
-    },
     {
       "code": "Long March 5B/YZ-2 · SatNet LEO Group 03",
       "site": "文昌航天发射场",
@@ -3000,6 +2980,26 @@
       "sunAlt": 19.68,
       "twilight": false,
       "twilightDesc": "白天（太阳高度角 19.7°）· 无法拍摄火箭云"
+    },
+    {
+      "code": "Kuaizhou 1A · CentiSpace-1 Group 07-01 & 02",
+      "site": "酒泉卫星发射中心",
+      "color": "#D68910",
+      "path": [
+        [
+          40.967,
+          100.267
+        ],
+        [
+          40.967,
+          100.267
+        ]
+      ],
+      "label": "12-22 02:37 · 白天发射 · Kuaizhou 1A · CentiSpace-1 Group 07-01 & 02",
+      "launchTime": "2026-12-21T18:37:00Z",
+      "sunAlt": -65.79,
+      "twilight": false,
+      "twilightDesc": "深夜（太阳高度角 -65.8°）· 无法拍摄火箭云"
     }
   ]
 }

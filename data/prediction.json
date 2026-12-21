@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-21T23:59:42+08:00",
-  "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live",
+  "fetched_at": "2026-12-22T06:57:30+08:00",
+  "source": "DAIP NOTAM + Launch Library 2",
   "next_launch": {
     "code": "Long March 8A · SatNet LEO Group 32",
     "site": "文昌航天发射场",
@@ -59,18 +59,18 @@
   },
   "upcoming": [
     {
-      "code": "Kuaizhou 11 · Unknown Payload",
+      "code": "Kuaizhou 1A · CentiSpace-1 Group 07-01 & 02",
       "site": "酒泉卫星发射中心",
       "site_lat": 40.967,
       "site_lng": 100.267,
-      "mission_type": "载人航天/商业发射",
+      "mission_type": "Navigation",
       "window_start": "2026-12-22T02:28:00+08:00",
       "window_end": "2026-12-22T02:50:00+08:00",
-      "est_t0": "2026-12-22T02:10:00+08:00",
-      "debris_zone": "落区 (39.72°N, 101.78°E)",
-      "debris_lat": 39.7208,
-      "debris_lng": 101.775,
-      "direction": "东南",
+      "est_t0": "2026-12-22T02:19:00+08:00",
+      "debris_zone": "落区详情待官方公布",
+      "debris_lat": 40.967,
+      "debris_lng": 100.267,
+      "direction": "待定",
       "twilight_favorable": false,
       "note": "深夜发射，高空进入地影，无法拍摄",
       "spots": [
@@ -102,37 +102,17 @@
           100.267
         ],
         [
-          39.7208,
-          101.775
+          40.967,
+          100.267
         ]
       ],
-      "label": "2026年12月22日 02:35 · Kuaizhou 11",
-      "launchTime": "2026-12-21T18:28:00.000Z",
-      "sunAlt": -65.5,
+      "label": "2026年12月22日 02:37 · Kuaizhou 1A",
+      "launchTime": "2026-12-21T18:37:00.000Z",
+      "sunAlt": -65.79,
       "twilight": false,
-      "twilightDesc": "深夜（太阳高度角 -65.5°）· 无法拍摄火箭云",
+      "twilightDesc": "深夜（太阳高度角 -65.8°）· 无法拍摄火箭云",
       "status": "go",
-      "debris_polygons": [
-        [
-          [
-            39.78333,
-            101.48333
-          ],
-          [
-            39.95,
-            101.75
-          ],
-          [
-            39.66667,
-            102.06667
-          ],
-          [
-            39.48333,
-            101.8
-          ]
-        ]
-      ],
-      "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live"
+      "source": "Launch Library 2"
     },
     {
       "code": "A6636/26",
