@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2026-12-21T08:18:22+08:00",
+  "fetched_at": "2026-12-21T14:06:25+08:00",
   "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live",
   "next_launch": {
-    "code": "Long March 8A · SatNet LEO Group TBD?",
+    "code": "Long March 8A · SatNet LEO Group 32",
     "site": "文昌航天发射场",
     "site_lat": 19.6143,
     "site_lng": 110.9512,
-    "mission_type": "海上发射 · 低倾角轨道",
+    "mission_type": "Communications",
     "window_start": "2026-12-21T08:35:00+08:00",
-    "window_end": "2026-12-21T09:11:00+08:00",
-    "est_t0": "2026-12-21T08:17:00+08:00",
-    "debris_zone": "南海 · 落区 (7.64°N, 120.60°E)",
-    "debris_lat": 7.6357,
-    "debris_lng": 120.5976,
-    "direction": "东南 · 出海方向",
+    "window_end": "2026-12-21T09:00:00+08:00",
+    "est_t0": "2026-12-21T08:28:00+08:00",
+    "debris_zone": "落区详情待官方公布",
+    "debris_lat": 19.6143,
+    "debris_lng": 110.9512,
+    "direction": "待定",
     "twilight_favorable": false,
     "note": "白天发射，高空尾迹不被阳光照亮，通常无法形成可见火箭云",
     "spots": [
@@ -45,75 +45,17 @@
         110.9512
       ],
       [
-        12.75,
-        116.5867
-      ],
-      [
-        7.6357,
-        120.5976
+        19.6143,
+        110.9512
       ]
     ],
-    "label": "2026年12月21日 08:40 · Long March 8A",
-    "launchTime": "2026-12-21T00:35:00.000Z",
-    "sunAlt": 21.01,
+    "label": "2026年12月21日 08:46 · Long March 8A",
+    "launchTime": "2026-12-21T00:46:00.000Z",
+    "sunAlt": 19.68,
     "twilight": false,
-    "twilightDesc": "白天（太阳高度角 21.0°）· 无法拍摄火箭云",
+    "twilightDesc": "白天（太阳高度角 19.7°）· 无法拍摄火箭云",
     "status": "go",
-    "debris_polygons": [
-      [
-        [
-          12.96667,
-          116.13333
-        ],
-        [
-          13.3,
-          116.58333
-        ],
-        [
-          12.43333,
-          117.26667
-        ],
-        [
-          12.08333,
-          116.81667
-        ],
-        [
-          12.96667,
-          116.13333
-        ]
-      ],
-      [
-        [
-          7.96667,
-          119.95
-        ],
-        [
-          8.4,
-          120.53333
-        ],
-        [
-          7.53333,
-          121.21667
-        ],
-        [
-          7.41667,
-          121.18333
-        ],
-        [
-          7.08333,
-          120.73333
-        ],
-        [
-          7.08333,
-          120.61667
-        ],
-        [
-          7.96667,
-          119.95
-        ]
-      ]
-    ],
-    "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live"
+    "source": "Launch Library 2"
   },
   "upcoming": [
     {
@@ -191,6 +133,82 @@
         ]
       ],
       "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live"
+    },
+    {
+      "code": "A6636/26",
+      "site": "酒泉卫星发射中心",
+      "site_lat": 40.967,
+      "site_lng": 100.267,
+      "mission_type": "载人航天/商业发射",
+      "window_start": "2026-12-23T13:50:00+08:00",
+      "window_end": "2026-12-23T16:30:00+08:00",
+      "est_t0": "2026-12-23T13:32:00+08:00",
+      "debris_zone": "落区 (37.89°N, 94.38°E)",
+      "debris_lat": 37.8913,
+      "debris_lng": 94.3798,
+      "direction": "西南",
+      "twilight_favorable": false,
+      "note": "白天发射，高空尾迹不被阳光照亮，通常无法形成可见火箭云",
+      "spots": [
+        {
+          "name": "45号观礼点",
+          "type": "官方",
+          "detail": "约2km · 正对发射工位",
+          "lat": 40.955,
+          "lng": 100.285
+        },
+        {
+          "name": "96号观礼点",
+          "type": "官方",
+          "detail": "约2km · 地势略高",
+          "lat": 40.95,
+          "lng": 100.29
+        },
+        {
+          "name": "巴彦宝格德狼心山",
+          "type": "外围",
+          "detail": "远眺发射场全景",
+          "lat": 40.92,
+          "lng": 100.24
+        }
+      ],
+      "path": [
+        [
+          40.967,
+          100.267
+        ],
+        [
+          37.8913,
+          94.3798
+        ]
+      ],
+      "label": "2026年12月23日 13:50 · A6636/26",
+      "launchTime": "2026-12-23T05:50:00.000Z",
+      "sunAlt": 20.55,
+      "twilight": false,
+      "twilightDesc": "白天（太阳高度角 20.5°）· 无法拍摄火箭云",
+      "status": "go",
+      "debris_polygons": [
+        [
+          [
+            38.00833,
+            95.04222
+          ],
+          [
+            37.93556,
+            93.71028
+          ],
+          [
+            37.77472,
+            93.72444
+          ],
+          [
+            37.84667,
+            95.04222
+          ]
+        ]
+      ],
+      "source": "DAIP NOTAM"
     },
     {
       "code": "A6577/26",

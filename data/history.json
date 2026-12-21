@@ -1,26 +1,6 @@
 {
-  "fetched_at": "2026-12-21T08:18:22+08:00",
+  "fetched_at": "2026-12-21T14:06:25+08:00",
   "records": [
-    {
-      "code": "Long March 2F/G · Shenzhou 20",
-      "site": "酒泉卫星发射中心",
-      "color": "#D68910",
-      "path": [
-        [
-          40.967,
-          100.267
-        ],
-        [
-          40.967,
-          100.267
-        ]
-      ],
-      "label": "04-24 17:17 · 白天发射 · Long March 2F/G · Shenzhou 20",
-      "launchTime": "2025-04-24T09:17:31Z",
-      "sunAlt": 30.92,
-      "twilight": false,
-      "twilightDesc": "白天（太阳高度角 30.9°）· 无法拍摄火箭云"
-    },
     {
       "code": "Long March 3B/E · Tianlian 2-05",
       "site": "西昌卫星发射中心",
@@ -3000,6 +2980,26 @@
       "sunAlt": -72.19,
       "twilight": false,
       "twilightDesc": "深夜（太阳高度角 -72.2°）· 无法拍摄火箭云"
+    },
+    {
+      "code": "Long March 8A · SatNet LEO Group 32",
+      "site": "文昌航天发射场",
+      "color": "#C0392B",
+      "path": [
+        [
+          19.6143,
+          110.9512
+        ],
+        [
+          19.6143,
+          110.9512
+        ]
+      ],
+      "label": "12-21 08:46 · 白天发射 · Long March 8A · SatNet LEO Group 32",
+      "launchTime": "2026-12-21T00:46:00Z",
+      "sunAlt": 19.68,
+      "twilight": false,
+      "twilightDesc": "白天（太阳高度角 19.7°）· 无法拍摄火箭云"
     }
   ]
 }
