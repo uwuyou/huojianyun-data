@@ -1,26 +1,6 @@
 {
-  "fetched_at": "2026-12-24T19:17:30+08:00",
+  "fetched_at": "2026-12-25T01:53:46+08:00",
   "records": [
-    {
-      "code": "Long March 5B/YZ-2 · SatNet LEO Group 03",
-      "site": "文昌航天发射场",
-      "color": "#C0392B",
-      "path": [
-        [
-          19.6143,
-          110.9512
-        ],
-        [
-          19.6143,
-          110.9512
-        ]
-      ],
-      "label": "04-29 04:10 · 白天发射 · Long March 5B/YZ-2 · SatNet LEO Group 03",
-      "launchTime": "2025-04-28T20:10:00Z",
-      "sunAlt": -26.98,
-      "twilight": false,
-      "twilightDesc": "深夜（太阳高度角 -27.0°）· 无法拍摄火箭云"
-    },
     {
       "code": "Long March 6A · Yaogan 40 Group 02",
       "site": "太原卫星发射中心",
@@ -3000,6 +2980,26 @@
       "sunAlt": -65.79,
       "twilight": false,
       "twilightDesc": "深夜（太阳高度角 -65.8°）· 无法拍摄火箭云"
+    },
+    {
+      "code": "Long March 2C · Yaogan 51-01 to 03",
+      "site": "西昌卫星发射中心",
+      "color": "#1F618D",
+      "path": [
+        [
+          28.2463,
+          102.027
+        ],
+        [
+          28.2463,
+          102.027
+        ]
+      ],
+      "label": "12-24 22:27 · 白天发射 · Long March 2C · Yaogan 51-01 to 03",
+      "launchTime": "2026-12-24T14:27:00Z",
+      "sunAlt": -52.81,
+      "twilight": false,
+      "twilightDesc": "深夜（太阳高度角 -52.8°）· 无法拍摄火箭云"
     }
   ]
 }
