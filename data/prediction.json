@@ -1,21 +1,21 @@
 {
-  "fetched_at": "2026-12-26T17:37:48+08:00",
-  "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live",
+  "fetched_at": "2026-12-27T00:09:00+08:00",
+  "source": "DAIP NOTAM + Launch Library 2",
   "next_launch": {
-    "code": "Unconfirmed Vehicle",
+    "code": "Long March 4B · Yaogan 56-04 to 09",
     "site": "酒泉卫星发射中心",
     "site_lat": 40.967,
     "site_lng": 100.267,
-    "mission_type": "太阳同步轨道卫星",
-    "window_start": "2026-12-26T18:00:00+08:00",
-    "window_end": "2026-12-26T18:00:00+08:00",
-    "est_t0": "2026-12-26T17:42:00+08:00",
+    "mission_type": "Government/Top Secret",
+    "window_start": "2026-12-26T19:32:00+08:00",
+    "window_end": "2026-12-26T19:54:00+08:00",
+    "est_t0": "2026-12-26T19:22:00+08:00",
     "debris_zone": "落区详情待官方公布",
     "debris_lat": 40.967,
     "debris_lng": 100.267,
     "direction": "待定",
-    "twilight_favorable": true,
-    "note": "接近晨昏时段，高空尾迹可能被阳光照亮，适合尾迹云/火箭云拍摄",
+    "twilight_favorable": false,
+    "note": "深夜发射，高空进入地影，无法拍摄",
     "spots": [
       {
         "name": "45号观礼点",
@@ -49,13 +49,13 @@
         100.267
       ]
     ],
-    "label": "2026年12月26日 18:00 · Unconfirmed Vehicle",
-    "launchTime": "2026-12-26T10:00:00.000Z",
-    "sunAlt": -1.39,
-    "twilight": true,
-    "twilightDesc": "晨昏阶段（太阳高度角 -1.4°）· 可拍摄火箭云",
+    "label": "2026年12月26日 19:40 · Long March 4B",
+    "launchTime": "2026-12-26T11:40:00.000Z",
+    "sunAlt": -18.76,
+    "twilight": false,
+    "twilightDesc": "深夜（太阳高度角 -18.8°）· 无法拍摄火箭云",
     "status": "go",
-    "source": "RocketLaunch.Live + DAIP NOTAM + Launch Library 2"
+    "source": "Launch Library 2"
   },
   "upcoming": [
     {

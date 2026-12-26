@@ -1,26 +1,6 @@
 {
-  "fetched_at": "2026-12-26T17:37:48+08:00",
+  "fetched_at": "2026-12-27T00:09:00+08:00",
   "records": [
-    {
-      "code": "Long March 6A · Yaogan 40 Group 02",
-      "site": "太原卫星发射中心",
-      "color": "#1E8449",
-      "path": [
-        [
-          38.849,
-          111.608
-        ],
-        [
-          38.849,
-          111.608
-        ]
-      ],
-      "label": "05-11 21:27 · 白天发射 · Long March 6A · Yaogan 40 Group 02",
-      "launchTime": "2025-05-11T13:27:00Z",
-      "sunAlt": -18.87,
-      "twilight": false,
-      "twilightDesc": "深夜（太阳高度角 -18.9°）· 无法拍摄火箭云"
-    },
     {
       "code": "Long March 3C/E · TJSW-19",
       "site": "西昌卫星发射中心",
@@ -3000,6 +2980,26 @@
       "sunAlt": -52.81,
       "twilight": false,
       "twilightDesc": "深夜（太阳高度角 -52.8°）· 无法拍摄火箭云"
+    },
+    {
+      "code": "Long March 4B · Yaogan 56-04 to 09",
+      "site": "酒泉卫星发射中心",
+      "color": "#D68910",
+      "path": [
+        [
+          40.967,
+          100.267
+        ],
+        [
+          40.967,
+          100.267
+        ]
+      ],
+      "label": "12-26 19:40 · 白天发射 · Long March 4B · Yaogan 56-04 to 09",
+      "launchTime": "2026-12-26T11:40:00Z",
+      "sunAlt": -18.76,
+      "twilight": false,
+      "twilightDesc": "深夜（太阳高度角 -18.8°）· 无法拍摄火箭云"
     }
   ]
 }
