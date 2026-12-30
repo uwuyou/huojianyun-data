@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-31T00:53:57+08:00",
-  "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live",
+  "fetched_at": "2026-12-31T06:42:19+08:00",
+  "source": "DAIP NOTAM + Launch Library 2",
   "next_launch": {
     "code": "Long March 12 · SatNet LEO Group TBD?",
     "site": "文昌航天发射场",
@@ -79,7 +79,7 @@
         ]
       ]
     ],
-    "source": "DAIP NOTAM + Launch Library 2 + RocketLaunch.Live"
+    "source": "DAIP NOTAM + Launch Library 2"
   },
   "upcoming": []
 }
